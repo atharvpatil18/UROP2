@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { TranslateView } from './components/TranslateView';
 import { TrainingView } from './components/TrainingView';
 import { DashboardView } from './components/DashboardView';
